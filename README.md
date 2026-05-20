@@ -1,24 +1,28 @@
-# Kev Le - Software Engineer
+# Hey, I'm Kev 👋
 
-I'm a self-taught software engineer based in Wellington, NZ. I've been coding 
-since high school and I'm now focused on building real full-stack and mobile 
-products.
+Self-taught software engineer based in Wellington, NZ. Been coding since high 
+school and now focused on building real full-stack and mobile products.
 
-Right now I'm on contract at Hardy Rifle Engineering building production web 
-apps, and working on Skimp, a cross-platform mobile app I'm designing and 
-building from scratch.
+Currently on contract at Hardy Rifle Engineering building production web apps, 
+and working on Skimp — a cross-platform mobile app I'm designing and building 
+from scratch.
 
 ## What I'm building
-- **Rifle Configurator** — Full-stack 3D product configurator for Hardy Rifle 
-  Engineering (Next.js, React, Supabase)
-  (builder.hardyrifle.com)
-  
-- **Skimp** — Cross-platform mobile app with Expo, Python/Django backend (in progress)
-  (tryskimp.com)
 
-## Currently learning
-TypeScript · Django · AWS
+🔫 **Rifle Configurator** — Full-stack 3D product configurator for Hardy Rifle 
+Engineering that automates their sales pipeline from customer interest through 
+to dealer handoff.  
+`Next.js` `React` `Supabase` `Vercel`  
+🔗 [builder.hardyrifle.com](https://builder.hardyrifle.com)
+
+📱 **Skimp** — Cross-platform mobile app (iOS + Android) with a Python/Django 
+backend, currently in development.  
+`Expo` `React Native` `Django` `AWS`  
+🔗 [tryskimp.com](https://tryskimp.com)
+
+## What I'm learning
+`TypeScript` `Django` `AWS`
 
 ## Get in touch
-📧 kevle.mp4@gmail.com  
-💼 linkedin.com/in/kev-le-nz
+📧 kevle.mp4@gmail.com
+💼 [linkedin.com/in/kev-le-nz](https://linkedin.com/in/kev-le-nz)
