@@ -1,16 +1,20 @@
-## Hi there 👋
+# Kev Le — Software Engineer
 
-<!--
-**KevZ03/KevZ03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught full-stack developer based in Wellington, NZ. Currently on contract 
+at Hardy Rifle Engineering and building Skimp (cross-platform mobile app).
 
-Here are some ideas to get you started:
+## What I work with
+Next.js · React · React Native (Expo) · JavaScript · Python  
+Supabase · Tailwind CSS · Vite · REST APIs · CI/CD · Vercel · Netlify
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+- 🔫 **Rifle Configurator** — Full-stack 3D product configurator for Hardy Rifle 
+  Engineering (Next.js, React, Supabase)
+- 📱 **Skimp** — Cross-platform mobile app with Expo, Python/Django backend (in progress)
+
+## Currently learning
+TypeScript · Django · AWS
+
+## Get in touch
+📧 kevle.mp4@gmail.com  
+💼 linkedin.com/in/kev-le-nz
