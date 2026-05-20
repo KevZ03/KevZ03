@@ -1,16 +1,20 @@
-# Kev Le — Software Engineer
+# Kev Le - Software Engineer
 
-Self-taught full-stack developer based in Wellington, NZ. Currently on contract 
-at Hardy Rifle Engineering and building Skimp (cross-platform mobile app).
+I'm a self-taught software engineer based in Wellington, NZ. I've been coding 
+since high school and I'm now focused on building real full-stack and mobile 
+products.
 
-## What I work with
-Next.js · React · React Native (Expo) · JavaScript · Python  
-Supabase · Tailwind CSS · Vite · REST APIs · CI/CD · Vercel · Netlify
+Right now I'm on contract at Hardy Rifle Engineering building production web 
+apps, and working on Skimp, a cross-platform mobile app I'm designing and 
+building from scratch.
 
 ## What I'm building
-- 🔫 **Rifle Configurator** — Full-stack 3D product configurator for Hardy Rifle 
+- **Rifle Configurator** — Full-stack 3D product configurator for Hardy Rifle 
   Engineering (Next.js, React, Supabase)
-- 📱 **Skimp** — Cross-platform mobile app with Expo, Python/Django backend (in progress)
+  (builder.hardyrifle.com)
+  
+- **Skimp** — Cross-platform mobile app with Expo, Python/Django backend (in progress)
+  (tryskimp.com)
 
 ## Currently learning
 TypeScript · Django · AWS
